@@ -1,0 +1,5 @@
+# 本地发布脚本含 token 输入框，绝不入库
+一键发布到GitHub.bat
+*.bat
+.DS_Store
+Thumbs.db
